@@ -1,0 +1,1 @@
+"""NeuroScope: Neural activity analysis and visualization."""

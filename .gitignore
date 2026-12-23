@@ -21,3 +21,8 @@ data/raw/
 
 # Environment variables
 .env
+
+# Python packaging
+*.egg-info/
+build/
+dist/
