@@ -31,8 +31,6 @@ an interactive Streamlit dashboard.
 
 ## Dashboard
 
-## Dashboard
-
 ### Raster Plot
 
 ![Raster Plot](docs/images/raster_plot.png)
